@@ -53,6 +53,25 @@ Here are some ideas to get you started:
 * 📐 **Optimization:** (e.g. Gradient-based Methods, Non-Convex Optimization, Saddle Point Escape Mechanics, Operations Research)
 * 📊 **Data Science:** (e.g. Statistical learning, Applied Data Analytics, Explainable AI (XAI))
 
+## 🤝 Mentoring 
+
+### AY: 2026 - 2027
+#### 🌾 Qualified Scientist / Technical Adviser *(Ongoing)*
+**Project:** [**RADAR: Regression-Based Agricultural Drought Analysis and Risk Prediction in Cavite Using Multi-Year NASA POWER Climatological Data, Random Forest, SHAP, and ALE**](https://github.com/Ariestootl/Agriclimatology_Cavite)  
+**Institution:** *Cavite Science Integrated School (RSHS) – Senior High School (STEM)*
+>[!NOTE]
+> - Provide hands-on mentorship to STEM students in Python programming, applied machine learning (scikit-learn), and Explainable AI.
+> - Lead live coding demonstrations and provide rigorous validation of student-developed predictive models.
+> - Guide the application of advanced computational methods to solve local agricultural challenges.
+
+#### 🧠 Qualified Scientist / Technical Adviser *(Ongoing)*
+**Project:** [**Modified Parameterized Gaussian Error Linear Unit (MP-GELU): Mathematical Analysis and Stable Gradient Propagation in Deep Neural Networks**](https://github.com/Ariestootl/MPGELU)
+**Institution:** *Parañaque Science High School – Junior High School (STEM)*
+>[!NOTE]
+> - Provide hands-on mentorship to STEM students in standard calculus, PyTorch, and deep learning systems engineering.
+> - Lead the development of baseline implementations (PGELU) and guide the mathematical derivation, asymptotic analysis, and implementation of their MP-GELU activation function.
+> - Supervise architectural design, live coding demonstrations, custom CNN training scripts, and comparative benchmarking.
+
 
 # 🌐 Socials:
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--2328--8257-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-2328-8257) [![Faculty Profile](https://img.shields.io/badge/UP_Diliman-Faculty_Profile-7B1113?logo=google-scholar&logoColor=white)](https://math.upd.edu.ph/faculty/de-los-santos-jose-aries) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ariestootl) [![University Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jedelossantos1@up.edu.ph)[![Personal Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ariestootle@gmail.com)
