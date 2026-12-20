@@ -46,7 +46,7 @@ Here are some ideas to get you started:
   *Maritime Academy of Asia and the Pacific*
 
 ## 🏫 Academic Affiliation
-**[Numerical Analysis Scientific Computing (NASC) Group](https://math.upd.edu.ph/research/numerical-analysis-and-scientific-computing)** | Institute of Mathematics, UP Diliman
+**[Numerical Analysis Scientific Computing (NASC) Group](https://math.upd.edu.ph/research/numerical-analysis-and-scientific-computing)** | **[Institute of Mathematics]()**, University of the Philippines Diliman
 
 ## 🧪 Research Interests
 * ⚙️ **Scientific Machine Learning:** (e.g. Physics-Informed Neural Networks (PINNs/PIKANs), Inverse Problems in Partial Differential Equations, Mean Curvature Flow (MCF))
@@ -58,7 +58,7 @@ Here are some ideas to get you started:
 
 ### AY: 2026 - 2027
 #### 🌾 Qualified Scientist / Technical Adviser *(Ongoing)*
-**Project:** [**RADAR: Regression-Based Agricultural Drought Analysis and Risk Prediction in Cavite Using Multi-Year NASA POWER Climatological Data, Random Forest, SHAP, and ALE**](https://github.com/Ariestootl/Agriclimatology_Cavite)  
+**Project:** **[RADAR: Regression-Based Agricultural Drought Analysis and Risk Prediction in Cavite Using Multi-Year NASA POWER Climatological Data, Random Forest, SHAP, and ALE](https://github.com/Ariestootl/Agriclimatology_Cavite)**
 **Institution:** *Cavite Science Integrated School (RSHS) – Senior High School (STEM)*
 >[!NOTE]
 > - Provide hands-on mentorship to STEM students in Python programming, applied machine learning (scikit-learn), and Explainable AI.
@@ -66,7 +66,7 @@ Here are some ideas to get you started:
 > - Guide the application of advanced computational methods to solve local agricultural challenges.
 
 #### 🧠 Qualified Scientist / Technical Adviser *(Ongoing)*
-**Project:** [**Modified Parameterized Gaussian Error Linear Unit (MP-GELU): Mathematical Analysis and Stable Gradient Propagation in Deep Neural Networks**](https://github.com/Ariestootl/MPGELU)
+**Project:** **[Modified Parameterized Gaussian Error Linear Unit (MP-GELU): Mathematical Analysis and Stable Gradient Propagation in Deep Neural Networks](https://github.com/Ariestootl/MPGELU)**
 **Institution:** *Parañaque Science High School – Junior High School (STEM)*
 >[!NOTE]
 > - Provide hands-on mentorship to STEM students in standard calculus, PyTorch, and deep learning systems engineering.
