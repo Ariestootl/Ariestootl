@@ -34,7 +34,8 @@ Here are some ideas to get you started:
 # 👩‍💻 About Me
 
 ## 👨‍🏫 Current Role
-**Lecturer** | Institute of Mathematics, College of Science, University of the Philippines Diliman
+* **Lecturer** | Institute of Mathematics, College of Science, University of the Philippines Diliman
+* **Machine Learning Researcher** | University of the Philippines Diliman
 
 ## 🎓 Education
 * 🎯 **Doctor of Philosophy (Ph.D.) in Data Science** | **2025 – Present**  
