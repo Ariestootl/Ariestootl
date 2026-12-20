@@ -42,11 +42,12 @@ Here are some ideas to get you started:
   *Data Science Program, College of Science, University of the Philippines (UP) Diliman*
 * 📜 **Master of Science (M.Sc.) in Applied Mathematics** | **2023 – 2025**  
   *Institute of Mathematics, College of Science, University of the Philippines (UP) Diliman*
+  * Thesis: **[Perturbed Accelerated Gradient Method with Adaptive Learning Rate (PAGMA)](https://math.upd.edu.ph/2024/11/perturbed-accelerated-gradient-method-with-adaptive-learning-rate-pagma)**
 * 📜 **Bachelor of Science (B.Sc.) in Marine Transportation** | **2013 – 2018**  
   *Maritime Academy of Asia and the Pacific*
 
 ## 🏫 Academic Affiliation
-**[Numerical Analysis Scientific Computing (NASC) Group](https://math.upd.edu.ph/research/numerical-analysis-and-scientific-computing)** | **[Institute of Mathematics]()**, University of the Philippines Diliman
+**[Numerical Analysis Scientific Computing (NASC) Group](https://math.upd.edu.ph/research/numerical-analysis-and-scientific-computing)** | **[Institute of Mathematics](https://math.upd.edu.ph/)**, University of the Philippines Diliman
 
 ## 🧪 Research Interests
 * ⚙️ **Scientific Machine Learning:** (e.g. Physics-Informed Neural Networks (PINNs/PIKANs), Inverse Problems in Partial Differential Equations, Mean Curvature Flow (MCF))
